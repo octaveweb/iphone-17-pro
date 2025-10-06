@@ -1,0 +1,122 @@
+@font-face {
+    font-family: apple;
+    src: url(./font/sf-pro-display_regular.woff2);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    height: 100%;
+    width: 100%;
+    background-color: #000;
+}
+
+
+nav {
+    height: 3vw;
+    width: 100%;
+    background-color: #000;
+    color: #fff;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul {
+    list-style-type: none;
+    display: flex;
+    gap: 3vw;
+}
+
+nav ul li {
+    font-size: .8vw;
+    font-family: apple;
+    font-weight: 100;
+    color: #ffffffb2;
+    cursor: pointer;
+}
+
+nav i {
+    font-size: .98vw;
+}
+
+nav .logo,
+nav .icon {
+    margin: 0 2.5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+nav .icon {
+    display: flex;
+    gap: 2vw;
+}
+
+.demo-tex {
+    height: 3.5vw;
+    width: 100%;
+    background-color: #1d1d1f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-size: .95vw;
+    font-family: apple;
+}
+.demo-tex a {
+    text-decoration: none;
+    color: #227cfc;
+    margin-left: .2vw;
+}
+
+.page1{
+    height: fit-content ;
+    width: 100%;
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    overflow: hidden;
+    position: relative;
+}
+
+.page1 video{
+    width: 83vw;
+    margin-top: 2.5vw;
+}
+.text{
+        display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: column;
+    position: absolute;
+    bottom: 0;
+     color: #fff; 
+}
+.btn{
+    padding: .4rem 1rem;
+    border-radius: 50vw;
+    border: none;
+    opacity: none;
+    font-family: apple;
+    font-size: 1.2vw;
+    font-weight: 600;
+    cursor: pointer;
+    background-color: #227cfc;          
+     color: #fff;  
+}
+.text p{
+    font-size: 1.1vw;
+    font-weight: 500;
+    font-family: apple;
+    margin: 1vw 0 2.5vw 0 ;    
+     color: #fff;    
+ }
